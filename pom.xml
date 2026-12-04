@@ -264,17 +264,17 @@
             <dependency>
                 <groupId>com.github.cafapi.ssl</groupId>
                 <artifactId>caf-ssl-core</artifactId>
-                <version>2.1.0-480</version>
+                <version>3.0.0-493</version>
             </dependency>
             <dependency>
                 <groupId>com.github.cafapi.ssl</groupId>
                 <artifactId>caf-ssl-spring</artifactId>
-                <version>2.1.0-480</version>
+                <version>3.0.0-493</version>
             </dependency>
             <dependency>
                 <groupId>com.github.cafapi.util.spring</groupId>
                 <artifactId>caf-propertysource-spring</artifactId>
-                <version>2.0.0-18</version>
+                <version>3.0.0-219</version>
             </dependency>
             <dependency>
                 <groupId>com.github.cafdataprocessing.services.staging</groupId>
@@ -1068,12 +1068,12 @@
             <dependency>
                 <groupId>org.jetbrains.kotlin</groupId>
                 <artifactId>kotlin-reflect</artifactId>
-                <version>2.4.21</version>
+                <version>2.5.0</version>
             </dependency>
             <dependency>
                 <groupId>org.jetbrains.kotlin</groupId>
                 <artifactId>kotlin-stdlib</artifactId>
-                <version>2.4.21</version>
+                <version>2.5.0</version>
             </dependency>
             <dependency>
                 <groupId>org.jspecify</groupId>
@@ -1363,13 +1363,13 @@
                         </image>
                         <image>
                             <repository>${dockerHubPublic}/cafapi/oraclelinux-jre25</repository>
-                            <tag>2.4.4</tag>
-                            <digest>sha256:a33595886f21e1398119613a3339d3f5245889e4bef8e338d38ba9e4e6cee90f</digest>
+                            <tag>2.4.5</tag>
+                            <digest>sha256:a1831f7e905483c8aa41e86d8a1049d58b848e9d6cf2247171a2461719d82ce8</digest>
                         </image>
                         <image>
                             <repository>${dockerHubPublic}/cafapi/oraclelinux-jre25-otel</repository>
-                            <tag>2.4.4</tag>
-                            <digest>sha256:abdb119e780130c5fc3c4da78a5f12de2a3acf582690f9b2fd6d628de423cfb3</digest>
+                            <tag>2.4.5</tag>
+                            <digest>sha256:0163803377fe93b9ca366b2415714f133fc8d3abe851de0c42a130ea6c7f113d</digest>
                         </image>
                         <image>
                             <repository>${dockerHubPublic}/cloudesire/webdav</repository>
