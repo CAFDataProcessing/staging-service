@@ -17,6 +17,9 @@
 debug: false
 server:
   port: 8080
+  tomcat:
+    servlet:
+      use-relative-redirects: false
 https:
   port: 8443
 management:
